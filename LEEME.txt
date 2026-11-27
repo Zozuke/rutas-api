@@ -1,0 +1,2 @@
+Sube esta carpeta como un proyecto NUEVO en Vercel. Tu API quedara en https://TU-PROYECTO.vercel.app/api
+Luego pon esa direccion en ROUTE_API de config.js de las 3 apps de Nexora.
